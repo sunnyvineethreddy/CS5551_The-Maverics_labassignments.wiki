@@ -4,7 +4,7 @@ Team : The Mavericks
 
 Team-Id: 7-1
 
-Contributors:
+## Contributors:
 
 Vineeth reddy, kottam - 15 
 
@@ -280,6 +280,8 @@ The main functionality of the API is that it will recognize the text in the imag
 ## References:
 
 [1]. https://cloud.google.com/vision/
+
 [2]. https://www.youtube.com/watch?v=CLjzLiU_GpE
+
 [3]. https://youtu.be/QETnC6SEwa0
 
